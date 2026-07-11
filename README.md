@@ -1,7 +1,7 @@
 # Probabilistic PT League Football Predictions ⚽📊
 
 **Authors:** Pedro Silva, Ramyad Raadi  
-**Institution:** University of Coimbra, Faculty of Science and Technologies (M.EIC / AI & Data Science)
+**Institution:** University of Coimbra, Faculty of Science and Technologies (LIACD / AI & Data Science)
 
 ## 📌 Overview
 This project implements an end-to-end probabilistic classification system for predicting match outcomes (Home Win, Draw, Away Win) in the Portuguese Football League. Moving beyond simple deterministic accuracy, this system focuses on generating **well-calibrated probabilities**, rigorously evaluating uncertainty using **Split Conformal Prediction**, and translating these probabilities into actionable sports betting strategies via **Utility Theory**.
